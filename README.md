@@ -8,18 +8,18 @@ Currently building a self-serve digital music store and taking on freelance web 
 
 ## Selected work
 
-**[Clarkeston](LINK)** · Next.js, TypeScript, Stripe
+**[Clarkeston](https://nick-clarke-dnb-artist-site.vercel.app/)** · Next.js, TypeScript, Stripe
 A drum and bass artist site with a self-serve digital store attached. Customers buy a track through Stripe Checkout, a verified webhook confirms the payment, and delivery is triggered automatically. Dynamic track routes, environment-managed secrets, no manual step between purchase and download.
 [Repo](https://github.com/NKC27/nick-clarke-dnb-artist-site)
 
 **[Solo Traveller](https://solo-traveller-main.onrender.com/)** · MERN, Socket.io
-A full-stack app for solo travellers, deployed and live. Real-time chat over websockets, MongoDB behind an Express API, React on the front.
+A full-stack app for solo travellers. Real-time chat over websockets, MongoDB behind an Express API, React on the front.
 [Repo](https://github.com/NKC27/solo-traveller-main)
 
-**[BUSINESS NAME](LINK)** · Next.js, Tailwind
+**Freelance sites for trades businesses** · Next.js, Tailwind
 Websites for trades businesses in Banbury and the surrounding area. Fast, mobile-first, built to get a plumber or electrician found and called rather than to win design awards.
 
-**[Portfolio](LINK)**
+**[Portfolio](https://nick-clarke-portfolio.vercel.app/)**
 Personal site collecting the above with a bit more detail on each build.
 
 ## Stack
@@ -34,6 +34,6 @@ I use AI tools as part of my normal workflow, mostly for scaffolding, rubber-duc
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/nick-clarke-8a8b70224) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](https://linkedin.com/in/nick-clarke-8a8b70224)
 
 Open to remote front-end and full-stack roles, and to freelance work.
